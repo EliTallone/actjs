@@ -1,0 +1,12 @@
+{
+  "name": "mi-proyecto-ci-cd",
+  "version": "1.0.0",
+  "description": "Ejemplo simple con CI/CD en GitHub Actions",
+  "main": "src/funciones.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
